@@ -3,8 +3,16 @@
   "name": "io.github.theluckystrike/uk-statutory-sick-pay-maternity-pay-calculator-mcp",
   "title": "UK Statutory Sick Pay and Maternity Pay",
   "description": "UK Statutory Sick Pay (April 2026 rules), Maternity Pay and National Living Wage from gov.uk.",
-  "version": "1.0.0",
-  "websiteUrl": "https://ukmoneycalc.com/calculators/maternity-pay/",
-  "repository": { "url": "https://github.com/theluckystrike/uk-statutory-sick-pay-maternity-pay-calculator-mcp", "source": "github" },
-  "remotes": [ { "type": "streamable-http", "url": "https://uk-statutory-sick-pay-maternity-pay-calculator-mcp.lipmichal.workers.dev/mcp" } ]
+  "version": "1.0.1",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/uk-statutory-sick-pay-maternity-pay-calculator-mcp/",
+  "repository": {
+    "url": "https://github.com/theluckystrike/uk-statutory-sick-pay-maternity-pay-calculator-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uk-statutory-sick-pay-maternity-pay-calculator-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
 }
